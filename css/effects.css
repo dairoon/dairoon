@@ -8,6 +8,8 @@ html.fx-wait body{visibility:hidden}
 @media (prefers-reduced-motion: no-preference){
   .fx-hide{opacity:0;transform:translateY(16px)}
   .fx-hide.fx-in{opacity:1;transform:none;transition:opacity .6s ease-out,transform .6s ease-out}
+  .fx-pre{opacity:0;transform:translateY(16px)}
+  .fx-pre.fx-go{opacity:1;transform:none;transition:opacity .6s ease-out,transform .6s ease-out}
   nav a{text-decoration:underline;text-decoration-color:transparent;text-underline-offset:8px;text-decoration-thickness:1px;transition:color .2s ease,text-decoration-color .2s ease}
   nav a:hover{color:#2555d9;text-decoration-color:#2555d9}
   .circle-link,.cta26 .go,.cta26 .next,.sub-contact a,.form-button{transition:transform .25s ease,box-shadow .25s ease}
@@ -18,4 +20,19 @@ html.fx-wait body{visibility:hidden}
   .nw-gallery .gr > div,.name-gallery figure,.kk-mom img{transition:transform .25s ease,box-shadow .25s ease}
   .nw-gallery .gr > div:hover{transform:translateY(-3px);box-shadow:0 8px 18px rgba(17,26,46,.14)}
   .name-gallery figure:hover,.kk-mom img:hover{transform:translateY(-3px)}
+}
+
+/* 푸터 보강(공통): 로고 | 회사 정보 | 바로가기 | 법적·SNS, 맨 아래 저작권 한 줄. 새 파일 없이 공통 CSS 한 곳에서 관리 */
+footer.site-footer{width:1200px;margin:0 auto;padding:40px 0 48px;border-top:1px solid #d7dbdf;display:grid;grid-template-columns:130px 1fr 130px 340px;column-gap:24px;row-gap:36px;align-items:start;font-size:14px;line-height:1.75;color:#6b7280}
+footer.site-footer .brand-logo{width:130px}
+footer.site-footer .ft-info p{margin:0;font-size:14px;line-height:1.75;color:#111827}
+footer.site-footer .ft-info p span{display:inline-block;min-width:112px;color:#6b7280}
+footer.site-footer a{color:#111827;text-decoration:none}
+footer.site-footer .ft-links,footer.site-footer .ft-legal{display:flex;flex-direction:column;align-items:flex-start;gap:0}
+footer.site-footer .ft-links a,footer.site-footer .ft-legal a{font-size:14px;line-height:1.75}
+footer.site-footer .socials{display:flex;gap:13px;font-size:14px;padding-top:0;margin-top:14px;color:#6b7280}
+footer.site-footer .ft-copy{grid-column:1 / -1;display:block;margin:0;font-size:13px;line-height:1.5;color:#6b7280}
+@media (prefers-reduced-motion: no-preference){
+  footer.site-footer a{text-decoration:underline;text-decoration-color:transparent;text-underline-offset:4px;text-decoration-thickness:1px;transition:color .2s ease,text-decoration-color .2s ease}
+  footer.site-footer a:hover{color:#2555d9;text-decoration-color:#2555d9}
 }

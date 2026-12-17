@@ -66,7 +66,7 @@ footer{padding:28px 0 32px}footer strong{font-size:14px}footer p{font-size:13px;
 .service-media .approved-game{width:580px;height:360px}.service-media .approved-game svg.numworm-art{width:580px;height:360px}
 .game-picture{width:640px}.game-picture>svg{width:640px}
 .mock{display:block;width:100%;height:auto}
-.wide-visual{width:1200px;margin:8px auto 88px}.wide-visual svg{width:1200px;height:auto}.wide-visual img{width:1200px;height:500px;display:block}
+.wide-visual{width:1200px;margin:72px auto 88px}.wide-visual svg{width:1200px;height:auto}.wide-visual img{width:1200px;height:500px;display:block}
 .sub-copy.wide{width:920px}.sub-copy.wide h1{font-size:40px;line-height:1.35}.sub-copy.wide p{max-width:760px}
 .feature{width:1200px;margin:0 auto 96px;display:grid;grid-template-columns:480px 640px;gap:80px;align-items:center}
 .feature.rev{grid-template-columns:640px 480px}.feature.rev .ft-visual{order:-1}
