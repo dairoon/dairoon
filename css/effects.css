@@ -1,0 +1,21 @@
+/* 가로 중앙 정렬: 1440 캔버스를 화면 가운데에 둔다(1440 폭에서는 변화 없음, 1440 미만은 이번 범위 밖이라 가로 스크롤) */
+html body{margin-left:auto;margin-right:auto}
+
+/* 글꼴 준비 전 본문 숨김(공간 유지): 글꼴 교체로 인한 레이아웃 이동(CLS) 방지. JS가 꺼져 있으면 적용되지 않음 */
+html.fx-wait body{visibility:hidden}
+
+/* 가벼운 효과: 스크롤 등장(JS가 fx-hide를 붙일 때만 숨김) + hover. 모션 줄이기 설정에서는 전부 꺼짐 */
+@media (prefers-reduced-motion: no-preference){
+  .fx-hide{opacity:0;transform:translateY(16px)}
+  .fx-hide.fx-in{opacity:1;transform:none;transition:opacity .6s ease-out,transform .6s ease-out}
+  nav a{text-decoration:underline;text-decoration-color:transparent;text-underline-offset:8px;text-decoration-thickness:1px;transition:color .2s ease,text-decoration-color .2s ease}
+  nav a:hover{color:#2555d9;text-decoration-color:#2555d9}
+  .circle-link,.cta26 .go,.cta26 .next,.sub-contact a,.form-button{transition:transform .25s ease,box-shadow .25s ease}
+  .circle-link:hover,.cta26 .go:hover,.cta26 .next:hover,.sub-contact a:hover,.form-button:hover{transform:translateY(-3px);box-shadow:0 8px 18px rgba(17,26,46,.14)}
+  .service-media{transition:none}
+  .service-card .card-link .service-media{transition:transform .25s ease}
+  .service-card .card-link:hover .service-media{transform:scale(1.02)}
+  .nw-gallery .gr > div,.name-gallery figure,.kk-mom img{transition:transform .25s ease,box-shadow .25s ease}
+  .nw-gallery .gr > div:hover{transform:translateY(-3px);box-shadow:0 8px 18px rgba(17,26,46,.14)}
+  .name-gallery figure:hover,.kk-mom img:hover{transform:translateY(-3px)}
+}
