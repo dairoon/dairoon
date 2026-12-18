@@ -105,3 +105,6 @@ footer{padding:28px 0 32px}footer strong{font-size:14px}footer p{font-size:13px;
 
 /* 법무 고지 한 줄(캡션 아님, 본문 16px 회색 보조) */
 .page-notice{width:1200px;margin:0 auto 48px;font-size:16px;line-height:1.75;color:#6b7280}
+
+/* Approved copy revision: N2/N3 paragraph separation on PC and mobile. */
+.nw-title .intro+.intro{margin-top:16px}
