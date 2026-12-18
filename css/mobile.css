@@ -165,3 +165,23 @@ html body.sub-a main p{width:auto!important;max-width:100%!important;min-width:0
 @media(max-width:1279px){html body .pv-wrap section h2{font-size:22px;line-height:30px}}
 
 @media(min-width:768px) and (max-width:1279px){.page-home .a-agency h2{line-height:32px}}
+
+/* R4: approved chart anchors and Home T6/T7 only; no desktop or Contact changes. */
+@media(max-width:1279px){
+ .page-stock .mv-price-chart .mv-pin{top:-19px;height:20px;padding:0 8px;font-size:12.5px;font-weight:800;line-height:20px;transform:translateX(-50%)}
+ .page-stock .mv-price-chart .mv-pin.one{left:calc(30.4878% + 1.560976px)}.page-stock .mv-price-chart .mv-pin.two{left:calc(71.9512% - 1.756096px)}
+ .page-stock .mv-small-chart{width:240px;max-width:100%;margin:0 0 12px}.page-stock .mv-small-chart img{width:100%;margin:0}
+ .page-stock .mv-small-chart .mv-number{top:7.55814%;font-size:12.5px;font-weight:800;line-height:12.5px;transform:translate(-50%,-50%)}.page-stock .mv-small-chart .mv-number.one{left:19.7479%}.page-stock .mv-small-chart .mv-number.two{left:65.9664%}
+ .page-stock .mv-indicator{display:grid;grid-template-columns:auto minmax(0,1fr);grid-template-rows:auto minmax(30px,auto);gap:4px 12px;border:0;padding:0;margin-top:4px}.page-stock .mv-indicator .mv-heading{margin:0}.page-stock .mv-indicator b,.page-stock .mv-indicator p{font-size:12px;line-height:17px}.page-stock .mv-indicator p{margin:0;width:max-content;max-width:100%;justify-self:end;text-align:right}.page-stock .mv-indicator img{grid-column:1/-1;justify-self:end;align-self:center;max-height:none;object-fit:contain;object-position:center}.page-stock .mv-indicator img[src*="R1_"]{width:92px;height:8px}.page-stock .mv-indicator img[src*="R2_"]{width:88px;height:30px}.page-stock .mv-indicator img[src*="R3_"]{width:94px;height:32px}
+ .page-home .ai-strip>div:has(>img[src$="T6.jpg"]){aspect-ratio:4/3}.page-home .ai-strip img[src$="T6.jpg"]{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;object-position:center}
+ .page-home .service-media.game{aspect-ratio:auto;border:1px solid #d7dbdf;overflow:hidden}.page-home .service-media.game .approved-game{width:100%;height:auto}.page-home .service-media.game img[src$="T7.jpg"]{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;object-position:center}
+ /* Reflow the existing vector legend below the price label, preserving every original SVG node and data coordinate. */
+ .page-home .ai-strip>div:nth-child(2){overflow:visible}.page-home .ai-strip>div:nth-child(2)>svg{overflow:visible;margin-bottom:20.180723%}
+ .page-home .ai-strip>div:nth-child(2)>svg>rect:first-child{height:292px}
+ .page-home .ai-strip>div:nth-child(2)>svg>text[x="14"][y="52"]{transform:translateY(12px)}
+ .page-home .ai-strip>div:nth-child(2)>svg>rect[x="158.82"],.page-home .ai-strip>div:nth-child(2)>svg>rect[x="166.82"],.page-home .ai-strip>div:nth-child(2)>svg>text[x="180.82"],.page-home .ai-strip>div:nth-child(2)>svg>line[x1="223.26"],.page-home .ai-strip>div:nth-child(2)>svg>text[x="253.26"]{transform:translate(-144.82px,43px)}
+ .page-home .ai-strip>div:nth-child(2)>svg>line:not([x1="223.26"]),.page-home .ai-strip>div:nth-child(2)>svg>path,.page-home .ai-strip>div:nth-child(2)>svg>rect:not(:first-child):not([x="158.82"]):not([x="166.82"]){transform:translateY(49px)}
+ .page-home .ai-strip>div:nth-child(2)>svg>text[y="208"]{transform:translateY(60px)}
+}
+
+@media(max-width:1279px){.page-stock .mv-price-chart .mv-pin{top:-20px}.page-home .ai-strip>div:nth-child(2){align-self:start}.page-home .ai-strip>div:nth-child(2)>svg{height:auto;min-height:0}}
