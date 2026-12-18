@@ -64,3 +64,15 @@ footer{padding:28px 0 32px}footer strong{font-size:14px}footer p{font-size:13px;
 .numworm-art{display:block;width:100%;height:auto}
 .service-media .approved-game{width:580px;height:360px}.service-media .approved-game svg.numworm-art{width:580px;height:360px}
 .game-picture{width:640px}.game-picture>svg{width:640px}
+
+/* 동의 체크 상태·키보드 초점: 크기·레이아웃 불변, 외부 이미지/폰트 없음 */
+.privacy-line{cursor:pointer}
+.privacy-line input{position:relative;cursor:pointer}
+.privacy-line input:checked{background:#111a2e}
+.privacy-line input:checked::after{content:"";position:absolute;left:5px;top:1px;width:5px;height:10px;border:solid #fff;border-width:0 2px 2px 0;transform:rotate(45deg)}
+.privacy-line input:focus-visible{outline:2px solid #2555d9;outline-offset:3px}
+
+/* 45: Contact form-area-only desktop exception, matching existing type/spacing. */
+@media (min-width:1280px){
+ .inquiry-form.email-delivery{display:block;margin-bottom:32px}.email-delivery .form-field{display:block}.email-delivery .form-field>p:not(.delivery-status){font-size:16px;line-height:28px;margin:0 0 12px}.email-delivery h2{font-size:28px;line-height:40px;letter-spacing:-.02em;margin:0;overflow-wrap:anywhere;user-select:text}.email-actions{display:flex;gap:16px;margin-top:16px}.email-actions .form-button{display:inline-flex;align-items:center;justify-content:center;height:52px;min-height:52px;margin:0}.email-delivery .delivery-status:empty,.email-delivery+br{display:none}
+}

@@ -18,7 +18,10 @@
   function fonts(){
     if(!waiting)return;
     var txt=(d.body&&d.body.textContent||'').replace(/\s+/g,' ');
-    Promise.all(['400','700','800'].map(function(w){return d.fonts.load(w+' 16px "Nanum Gothic"',txt);}))
+    /* 45: fonts.css is non-render-blocking. Wait for its activation, but keep the existing 2.5s visible-content safety timer. */
+    var link=d.querySelector('link[as="style"][href$="fonts.css"]');
+    var cssReady=(!link||link.sheet)?Promise.resolve():new Promise(function(resolve){link.addEventListener('load',resolve,{once:true});link.addEventListener('error',resolve,{once:true});});
+    cssReady.then(function(){return Promise.all(['400','700','800'].map(function(w){return d.fonts.load(w+' 16px "Nanum Gothic"',txt);}));})
       .then(function(){return d.fonts.ready;}).then(release,release);
   }
   /* 스크롤 등장 효과 (모션 줄이기 설정이면 사용 안 함) */
@@ -27,7 +30,7 @@
     var sel='main > section, main > figure, main > div:not(.pv-wrap), .pv-wrap > h1, .pv-wrap > .pv-lead, .pv-wrap > section';
     var els=d.querySelectorAll(sel),vh=window.innerHeight,list=[],n=0;
     for(var i=0;i<els.length;i++){
-      if(els[i].getBoundingClientRect().top<vh){els[i].classList.add('fx-pre');els[i].style.transitionDelay=(Math.min(n,2)*120)+'ms';n++;pre.push(els[i]);continue;}
+      if(els[i].getBoundingClientRect().top<vh){els[i].classList.add('fx-pre');els[i].style.setProperty('--fx-delay',(Math.min(n,2)*120)+'ms');n++;pre.push(els[i]);continue;}
       els[i].classList.add('fx-hide');list.push(els[i]);}
     if(!waiting)go();
     if(!list.length)return;
